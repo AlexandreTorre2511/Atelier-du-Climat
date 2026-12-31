@@ -16,7 +16,7 @@
     {
       "name": "EMAIL",
       "allowed_destination_addresses": [
-        "depannage06contact@gmail.com"
+        "atelierduclimat@gmail.com"
       ],
       "allowed_sender_addresses": [
         "demandes@envoi.atelierduclimat06.fr"
@@ -28,7 +28,7 @@
   },
   "vars": {
     "NOM_SITE": "Atelier du Climat",
-    "DESTINATAIRE": "depannage06contact@gmail.com",
+    "DESTINATAIRE": "atelierduclimat@gmail.com",
     "EXPEDITEUR": "demandes@envoi.atelierduclimat06.fr",
     "FORMULAIRES": {
       "/": {
