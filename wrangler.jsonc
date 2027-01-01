@@ -4,6 +4,10 @@
   "name": "atelier-du-climat",
   "main": "cloudflare/worker.js",
   "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "routes": [
+    { "pattern": "atelierduclimat06.fr/*", "zone_name": "atelierduclimat06.fr" }
+  ],
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
