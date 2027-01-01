@@ -43,3 +43,9 @@ Le workflow `.github/workflows/deploy.yml` construit le projet et tente de le pu
 - `public/logo.svg` : logo vectoriel.
 - `index.html` : document HTML et métadonnées SEO / partage.
 - `.github/workflows/deploy.yml` : build et déploiement GitHub Pages.
+
+## Hébergement
+
+Le site est hébergé par Cloudflare (Workers). Chaque envoi sur la branche `main` le met en ligne automatiquement.
+Le formulaire est reçu par `cloudflare/worker.js`, qui envoie la demande par e-mail ; l’adresse de réception se règle dans `wrangler.jsonc` et doit être validée dans Cloudflare (Email Service).
+`netlify.toml` est conservé le temps de la transition.
